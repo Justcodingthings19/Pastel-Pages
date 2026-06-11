@@ -1,0 +1,6 @@
+{
+  "name": "Pastel Pages",
+  "description": "Where Stories Begin and Creativity Blooms. A premium e-commerce bookstore and kawaii stationery boutique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
